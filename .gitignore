@@ -1,0 +1,9 @@
+kit/
+competition.json
+requirements.json
+out/
+output/
+media-generation-*.webp
+media-generation-*.json
+launch-poster.png
+x-upload-img.py
